@@ -1,0 +1,26 @@
+{
+  "name": "task-manager-api",
+  "version": "1.0.0",
+  "description": "Hệ thống Quản lý Task/Công việc - RESTful API (Node.js + Express + PostgreSQL)",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "setup": "cp .env.example .env && echo \"File .env da duoc tao. Hay mo .env va dien thong tin PostgreSQL.\""
+  },
+  "keywords": ["nodejs", "express", "postgresql", "jwt", "rest-api", "task-manager"],
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.11.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
